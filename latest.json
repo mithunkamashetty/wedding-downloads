@@ -1,10 +1,10 @@
 {
   "payload": {
     "appId": "com.jnanamantra.wedding",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "nativeVersion": "1.1.0",
-    "url": "https://github.com/mithunkamashetty/wedding-downloads/releases/download/web-v1.1.1/app-web.zip",
-    "checksum": "3cabad20a0e13f3e62ec8b3aba53a54be99faad4ae8bd60d9d84379c61da3633"
+    "url": "https://github.com/mithunkamashetty/wedding-downloads/releases/download/web-v1.1.2/app-web.zip",
+    "checksum": "74e2c123551b39831f377367d97ce7879d6f34ad76d01510e597f98732a2c58b"
   },
-  "signature": "eBP6KBeX7JoeSNUwphZv98rdelSlBTbhcMwrwpOQMRXBINmUut9cy+ekWqgOEtrebBfB+YhPHqUFMyT6XXX6SlenHHqRWS96EO0oFjgF1sUxbho9DIX6E8VlLS51LupXEpD481z2Gw+E+jYF4dYqCaW4oIgxn03UKj6mQ6PzzbgsTT/RjktVkUSo3RESCrwt5gH4UO/5XWFAwMZGq8kpyT3cCuh7B9/sgeDl0xi56BEC5JWBXMeXn8F1CYVOjcdKymCzrXnH9NXqC/BELWQfXGV3cU3741WODfO+pD7C9fqzaO5w0LbbyLFrp+LPhJrwYSgO3T7Q/ZrBUuXRPHOzyg=="
+  "signature": "VOZzhrQPgcw0RD9bH+aUjenbxTMxd2DzJ8mjX36f2xF4i7+KBg6/8P2OpXXfCbpOhKDDREuP1NcgDCwjPUl60o71jVvKZNCxnOh0DMRKnK8r2KjfoQVHmlXRzEaj1pSRpIEDaM11Jp3fnJbJnW4JBwwTEJd3gLkvpL7l698Lq11rpO/Q1q2w0h9j5rJSM5LoA8ygrSEiiZ7XG5ayAWFJOcAhgnpknWNIhAFzopZ54vk6fjeHLlFntsaRXUa3wjynur3E6aZaHc5ehW4g6rjDN/CAnBk0WN0ZSBEmvZ9hRDRhF/5MaZggLgjlTbQ9Srylyx03cK/TioZTFkLjO8rdwg=="
 }
